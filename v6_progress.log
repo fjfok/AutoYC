@@ -1,0 +1,4 @@
+=== Attempt 1 (wo  1 apr. 2026 09:37:45 CEST) ===
+  sim_time: 2025-06-24 12:18:04.373550, horizon_end: 2026-01-01 09:00:00.000000
+  funds: $696,078.42
+  tasks: {'completed_fail': 10, 'completed_success': 45, 'market': 200, 'planned': 4}

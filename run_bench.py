@@ -30,7 +30,7 @@ def main():
 
     # Set API key
     env = os.environ.copy()
-    env["ANTHROPIC_API_KEY"] = "REDACTED_KEY"
+    env["ANTHROPIC_API_KEY"] = os.environ.get("ANTHROPIC_API_KEY", "")
 
     # Run the benchmark
     cmd = [

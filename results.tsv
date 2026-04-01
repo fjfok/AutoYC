@@ -1,0 +1,8 @@
+commit	final_funds	tasks_done	tasks_failed	outcome	description
+1b3f7d0	-3607.21	1	12	bankruptcy	baseline (default prompt)
+7afd191	806333.04	79	4	horizon_end	v1: employee alloc (max 3), decision framework, RAT detection, runway monitoring
+3b842ad	665427.42	71	21	horizon_end	v2: trust specialization, 2-emp default, revenue threshold (WORSE - revert)
+ca740d8	1024440.41	120	20	horizon_end	v3: v1 + broad prestige, structured scratchpad, post-task updates (NEW BEST)
+5b5d7fe	-4639.13	4	12	bankruptcy	v4: employee teams, 2-3 concurrent (TOO AGGRESSIVE - revert)
+7fed8dd	1729452.18	160	6	horizon_end	v5: v3 + no-overlap, reward/emp selection, 2nd task when 4+ idle (NEW BEST)
+be921a3	1355483.67	158	13	horizon_end	v6: v5 + late-game caution (WORSE than v5 - revert)
